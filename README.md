@@ -4,7 +4,7 @@ I built an interactive Power BI report using MySQL and 5,000 synthetic
 retail order lines covering 2,500 orders. The report shows net revenue,
 gross profit, gross margin, and monthly sales trends, with a Region slicer.
 
-![Retail Sales & Profitability Overview](dashboard.png)
+Dashboard.img
 
 ## Key finding
 
