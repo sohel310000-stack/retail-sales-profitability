@@ -4,8 +4,7 @@ I built an interactive Power BI report using MySQL and 5,000 synthetic
 retail order lines covering 2,500 orders. The report shows net revenue,
 gross profit, gross margin, and monthly sales trends, with a Region slicer.
 
-Dashboard.img
-
+![Retail Sales & Profitability Overview](Dashboard.img)
 ## Key finding
 
 Keyboard sales at 15%, 20%, and 25% off generated ₹1,29,250 in combined
